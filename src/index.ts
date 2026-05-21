@@ -1,6 +1,6 @@
 import 'dotenv/config'
 import fastify from 'fastify'
-import { sdk } from './instrumentation.js'
+import { sdk } from './instrumentation'
 
 const server = fastify()
 

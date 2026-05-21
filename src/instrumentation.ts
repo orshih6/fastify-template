@@ -1,4 +1,4 @@
-import './logger.js'
+import './logger'
 import { FastifyOtelInstrumentation } from '@fastify/otel'
 import { NodeSDK } from '@opentelemetry/sdk-node'
 import { HttpInstrumentation } from '@opentelemetry/instrumentation-http'
@@ -7,7 +7,7 @@ import { ATTR_SERVICE_NAME, ATTR_SERVICE_VERSION } from '@opentelemetry/semantic
 import { OTLPTraceExporter } from '@opentelemetry/exporter-trace-otlp-http'
 import { PeriodicExportingMetricReader } from '@opentelemetry/sdk-metrics'
 // import { PgInstrumentation } from '@opentelemetry/instrumentation-pg'
-import { resourceFromAttributes } from '@opentelemetry/resources'
+import { resourceFromAttributes } from '@opentelemetry/resources';
 
 // noinspection SpellCheckingInspection
 export const sdk = new NodeSDK({

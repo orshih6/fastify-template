@@ -44,6 +44,7 @@
     "drizzle-orm": "^0.45.2",
     "drizzle-seed": "^0.3.1",
     "fastify": "^5.8.5",
+    "pg": "^8.21.0",
     "winston": "^3.19.0"
   },
   "devDependencies": {
