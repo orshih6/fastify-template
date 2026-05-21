@@ -1,0 +1,36 @@
+// dont forget to add this into >preferences: open keyboard shortcuts (json)
+[
+  {
+    "key": "shift+alt+/",
+    "command": "eslint.executeAutofix"
+  },
+  {
+    "key": "cmd+l",
+    "command": "claude-vscode.sidebar.open"
+  },
+  {
+    "key": "cmd+l",
+    "command": "claude-vscode.insertAtMention",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "cmd+l",
+    "command": "-expandLineSelection",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "alt+k",
+    "command": "-claude-vscode.insertAtMention",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "cmd+n",
+    "command": "claude-vscode.editor.open",
+    "when": "!config.claudeCode.useTerminal"
+  },
+  {
+    "key": "shift+cmd+escape",
+    "command": "-claude-vscode.editor.open",
+    "when": "!config.claudeCode.useTerminal"
+  }
+]
